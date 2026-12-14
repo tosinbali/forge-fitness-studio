@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="FORGE Fitness Studio - Personal training, strength coaching and fitness memberships.">
+  <meta name="theme-color" content="#101110">
+  <a href="#booking" class="header-button">GET STARTED</a>
+  <title>FORGE FITNESS STUDIO | Build Your Stronger Self</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <a href="#home" class="logo">FORGE<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="navigation">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#membership">Membership</a>
+      <a href="#booking">Book a session</a><a href="#dashboard">My bookings</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">PERSONAL TRAINING • STRENGTH • RESULTS</p>
+        <h1>BUILD YOUR<br>STRONGER <span>SELF.</span></h1>
+        <p class="hero-description">Expert coaching. Personalised training. Real results. Your fitness journey starts
+          here.</p>
+        <div class="hero-actions">
+          <a href="#booking" class="button button-primary">BOOK YOUR SESSION</a>
+          <a href="#services" class="button button-outline">EXPLORE SERVICES</a>
+        </div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Modern fitness gym">
+        <div class="image-overlay"><span>DISCIPLINE</span><span>DEDICATION</span><span>RESULTS</span></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>1:1</strong><span>PERSONAL COACHING</span></div>
+      <div><strong>100%</strong><span>PERSONALISED PLANS</span></div>
+      <div><strong>24/7</strong><span>ONLINE SUPPORT</span></div>
+      <div><strong>ALL</strong><span>FITNESS LEVELS</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT WE OFFER</p>
+        <h2>TRAIN WITH <span>PURPOSE.</span></h2>
+        <p>Choose the coaching experience that works for you.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">01</div>
+          <h3>Personal Training</h3>
+          <p>One-to-one coaching designed around your goals, ability and schedule.</p><a href="#booking">BOOK NOW →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">02</div>
+          <h3>Strength Training</h3>
+          <p>Build strength, improve technique and develop confidence in the gym.</p><a href="#booking">BOOK NOW →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">03</div>
+          <h3>Fitness Coaching</h3>
+          <p>Structured programmes to improve fitness, stamina and consistency.</p><a href="#booking">BOOK NOW →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">04</div>
+          <h3>Nutrition Guidance</h3>
+          <p>Practical nutrition guidance to support your training and lifestyle.</p><a href="#booking">BOOK NOW →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="membership-section" id="membership">
+      <div class="section-heading">
+        <p class="eyebrow">SIMPLE MEMBERSHIPS</p>
+        <h2>INVEST IN <span>YOURSELF.</span></h2>
+        <p>Find a package that matches your commitment.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <p class="plan-name">STARTER</p>
+          <h3>£49<span>/month</span></h3>
+          <p>For building a consistent fitness routine.</p>
+          <ul>
+            <li>2 coaching sessions</li>
+            <li>Basic training plan</li>
+            <li>Progress check-in</li>
+          </ul>
+          <button class="button button-outline select-plan" data-plan="Starter">CHOOSE STARTER</button>
+        </article>
+        <article class="price-card featured">
+          <div class="popular-tag">MOST POPULAR</div>
+          <p class="plan-name">PERFORMANCE</p>
+          <h3>£89<span>/month</span></h3>
+          <p>For people ready to take their training further.</p>
+          <ul>
+            <li>4 coaching sessions</li>
+            <li>Personalised training plan</li>
+            <li>Progress tracking</li>
+            <li>Nutrition guidance</li>
+          </ul>
+          <button class="button button-primary select-plan" data-plan="Performance">CHOOSE PERFORMANCE</button>
+        </article>
+        <article class="price-card">
+          <p class="plan-name">ELITE</p>
+          <h3>£149<span>/month</span></h3>
+          <p>For maximum support and accountability.</p>
+          <ul>
+            <li>8 coaching sessions</li>
+            <li>Personalised training plan</li>
+            <li>Weekly progress reviews</li>
+            <li>Nutrition guidance</li>
+          </ul>
+          <button class="button button-outline select-plan" data-plan="Elite">CHOOSE ELITE</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="booking-info">
+        <p class="eyebrow">YOUR NEXT STEP</p>
+        <h2>LET'S GET<br><span>TO WORK.</span></h2>
+        <p>Tell us a little about yourself and choose your preferred training session. Your booking will be saved on
+          this device.</p>
+        <div class="booking-note"><strong>READY TO START?</strong>
+          <p>Complete the form and take the first step towards your goals.</p>
+        </div>
+      </div>
+      <form id="bookingForm" class="booking-form">
+        <h3>BOOK A SESSION</h3>
+        <label for="name">Full name</label><input id="name" name="name" type="text" maxlength="100"
+          placeholder="Your full name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" maxlength="150"
+          placeholder="you@example.com" required>
+        <label for="service">Choose a service</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>Personal Training</option>
+          <option>Strength Training</option>
+          <option>Fitness Coaching</option>
+          <option>Nutrition Guidance</option>
+        </select>
+        <label for="plan">Membership package</label>
+        <select id="plan" name="plan">
+          <option value="No membership selected">No membership selected</option>
+          <option value="Starter">Starter - £49/month</option>
+          <option value="Performance">Performance - £89/month</option>
+          <option value="Elite">Elite - £149/month</option>
+        </select>
+        <label for="date">Preferred date</label><input id="date" name="date" type="date" required>
+        <label for="time">Preferred time</label>
+        <select id="time" name="time" required>
+          <option value="">Choose a time</option>
+          <option>07:00</option>
+          <option>09:00</option>
+          <option>11:00</option>
+          <option>13:00</option>
+          <option>15:00</option>
+          <option>17:00</option>
+          <option>19:00</option>
+        </select>
+        <label for="goals">Your fitness goals</label><textarea id="goals" name="goals" rows="3" maxlength="1000"
+          placeholder="Tell us what you want to achieve..."></textarea>
+        <button type="submit" class="button button-primary full-button">CONFIRM BOOKING</button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="dashboard-section" id="dashboard">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR ACCOUNT</p>
+        <h2>MY <span>BOOKINGS.</span></h2>
+        <p>View the sessions you've booked on this device.</p>
+      </div>
+      <div id="bookingList" class="booking-list">
+        <p class="empty-message">You haven't booked any sessions yet.</p>
+      </div>
+      <button id="clearBookings" class="clear-button" type="button">CLEAR ALL BOOKINGS</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">FORGE<span>.</span></a>
+    <p>TRAIN HARD. STAY CONSISTENT. BUILD YOURSELF.</p>
+    <p class="copyright">© 2026 FORGE FITNESS STUDIO. ALL RIGHTS RESERVED.</p>
+  </footer>
+</body>
+
+</html>
